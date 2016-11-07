@@ -8,7 +8,7 @@ The only other DSLs that exist are traditional visual calendars such as Google C
 
 ## Example computations
 
-#1: Run with `1hour 1pm 5pm 11/5 11/10` will cause the language to form a minTime (1pm) and maxTime (5pm) for each of the 6 days in the range of 11/5 - 11/10. The DSL will then query the min and max time for all 6 days, scan through the returned JSON file (a list of "busy" times - times that are not free), and return a list of times in those 6 days between 1pm and 5pm that has a length >= 1 hour.
+Run with `1hour 1pm 5pm 11/5 11/10` will cause the language to form a minTime (1pm) and maxTime (5pm) for each of the 6 days in the range of 11/5 - 11/10. The DSL will then query the min and max time for all 6 days, scan through the returned JSON file (a list of "busy" times - times that are not free), and return a list of times in those 6 days between 1pm and 5pm that has a length >= 1 hour.
 
 ## Language implementation
 
