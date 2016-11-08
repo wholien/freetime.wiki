@@ -2,22 +2,21 @@
 
 ## Last week's critique
 
-**TODO:** Fill in this part with a summary and reflection on the critque you
-received for last week's work. Answer questions such as:  How, specifically, did
-the feedback help improve the project? Did the feedback point out or offer
-something you hadn't considered? Did it help you make a design decision? Was it 
-helpful in addressing the most pressing issues in your project? How will you
-incorporate the feedback into your work? Will you change something about the 
-design, implementation, or evaluation as a result?
+I really liked Samantha's point about what choices the DSL allows the users to make. At the most
+primitive, the choices the users can make are only about time: duration, hours, and days. As I
+look to add more elements to the DSL, such as extra syntactic sugar (`1 hour 1pm 5pm 11/5 11/10`
+vs `1 hour between 1pm and 5pm, from 11/5 to 11/10...`), or add new features like recurrence and
+Google Map-related elements once the basic prototype starts working, keeping in mind the "choice"
+aspect of the DSL will be very important!
 
 ## Description
 
-**TODO:** Fill in this part with information about your work this week:
-important design decisions, changes to previous decisions, open questions,
-exciting milestones, preliminary results, etc. Feel free to include images
-(e.g., a sketch of the design or a screenshot of a running program), links to
-code, and any other resources that you think will help clearly convey your
-design process.
+I have been mostly reading about lexing and parsing in Go, as well as the thinking
+about how I want to represent the inputs. I've added preliminary possible tokens,
+and I hope to get onto the lexing and parsing parts this week so that I will have
+a prototype this weekend. The Google Calendar API side of things do not seem that
+difficult, as I will just need to iterate over the dates provides and create json
+requests (easy to do in Go - part of the reason I chose it).
 
 ## Questions
 
@@ -25,8 +24,18 @@ design process.
 you need to make, what implementation issue are you trying to solve, or how
 are you evaluating your design and implementation?**
 
+
+
 **What questions do you have for your critique partners? How can they best help
 you?**
 
-**How much time did you spend on the project this week? If you're working in a
-team, how did you share the labor?**
+What features do you really want to see? There are a lot of things I can do, and I
+almost feel as if my DSL is a bit on the "boring" side. However, this might be a
+premature question seeing as I do not yet have a working prototype. The answers to
+this question, however, would give me a better idea of what the potential "market"
+would be, and how I should prioritize my efforts.
+
+**Time**
+
+I did around 4 hours this week. This will go up this coming week because I need to
+finish the prototype
