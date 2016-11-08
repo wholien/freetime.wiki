@@ -24,7 +24,14 @@ requests (easy to do in Go - part of the reason I chose it).
 you need to make, what implementation issue are you trying to solve, or how
 are you evaluating your design and implementation?**
 
+There are no pressing issues for my project except for execution. Once I start
+the implementation, I'm sure there will be more issues and design-related questions
+that come up.
 
+I am evaluating the design currently as "easy-of-use" and "simplicity". The first
+and second are related, as I want the users to input as few keystrokes as possible
+to get their desired results (list of free times). That means at the moment, I am
+leaving behind syntactic sugar tokens such as `between` and `from`.
 
 **What questions do you have for your critique partners? How can they best help
 you?**
