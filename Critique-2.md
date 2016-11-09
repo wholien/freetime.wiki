@@ -19,4 +19,4 @@ While, if I was only interested in the MWF days it seems that I would currently 
 But it would be nice if there was a way I could provide a list of days for which the same constraints are applied, like so:
 ```
 1hour 1pm 5pm 11/14,11/16,11/18
-```.
+```
