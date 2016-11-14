@@ -13,6 +13,14 @@ perhaps a date range qualified by which weekday is preferred would be nice. That
 would definitely cut down on repeated actions.
 
 ## Description
+This week I mostly worked on the parser, scanners, and integrating the
+Google API into the design. It isn't quite at where I can just show off
+and get people to test, but it is getting there.
+
+Primarily what still needs to be done are:
+1. Incorporate today's comments into the DSL
+2. Make the scanner and parser communicate better (read: correctly)
+3. Send correct Google API calls 
 
 `2hour 1pm 5pm 11/5 1/10`
 
