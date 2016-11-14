@@ -12,12 +12,16 @@ design, implementation, or evaluation as a result?
 
 ## Description
 
-**TODO:** Fill in this part with information about your work this week:
-important design decisions, changes to previous decisions, open questions,
-exciting milestones, preliminary results, etc. Feel free to include images
-(e.g., a sketch of the design or a screenshot of a running program), links to
-code, and any other resources that you think will help clearly convey your
-design process.
+`2hour 1pm 5pm 11/5 1/10`
+
+returns:
+[{11/5: 2pm-3pm, 4pm-5pm}, ...]
+
+`1hour 1pm 5pm Mondays 12/3`
+
+return:
+{[2pm-3pm, 3:30pm-5pm]}
+
 
 ## Questions
 
