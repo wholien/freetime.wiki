@@ -2,6 +2,15 @@
 
 ## Last week's critique
 
+The critique definitely helped me to think about what the best grammar is.
+I will definitely keep the grammar to a minimum.
+
+I think my code structure will be more apparent over the days - even I'm not
+sure :D.
+
+I am not thinking about giving dates as lists (as Michael suggested). Later on,
+perhaps a date range qualified by which weekday is preferred would be nice. That
+would definitely cut down on repeated actions.
 
 ## Description
 
