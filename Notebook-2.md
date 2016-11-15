@@ -22,12 +22,14 @@ Primarily what still needs to be done are:
 2. Make the scanner and parser communicate better (read: correctly)
 3. Send correct Google API calls 
 
-`2hour 1pm 5pm 11/5 1/10`
+Example grammar and what is returned after the program has run:
+
+1. `2hour 1pm 5pm 11/5 1/10`
 
 returns:
-[{11/5: 2pm-3pm, 4pm-5pm}, ...]
+[{11/5: 2pm-3pm, 4pm-5pm}, {11/6: 2pm-4:45pm} ...]
 
-`1hour 1pm 5pm Mondays 12/3`
+2. `1hour 1pm 5pm Mondays 12/3`
 
 return:
 {[2pm-3pm, 3:30pm-5pm]}
@@ -39,10 +41,16 @@ return:
 you need to make, what implementation issue are you trying to solve, or how
 are you evaluating your design and implementation?**
 
-
+The pressing issue right now is to get the project working and start on recurrence
+related tasks. 
 
 **What questions do you have for your critique partners? How can they best help
 you?**
 
+Any suggestions or ideas about the grammar would be great, or pointing out anything
+that does not make sense / could be done better (grammar-wise)
+
 **How much time did you spend on the project this week? If you're working in a
 team, how did you share the labor?**
+
+Spent around 6 hours.
