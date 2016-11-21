@@ -17,12 +17,15 @@ their criteria.
 
 ## Description
 
-**TODO:** Fill in this part with information about your work this week:
-important design decisions, changes to previous decisions, open questions,
-exciting milestones, preliminary results, etc. Feel free to include images
-(e.g., a sketch of the design or a screenshot of a running program), links to
-code, and any other resources that you think will help clearly convey your
-design process.
+This week I primarily have been debugging the parser and thinking about the
+syntax for currently supported things. I have been delaying recurrence, but
+hopefully I will get on that this week. An example of what I've been thinking
+about is how I want to do individual days. At the moment, ranges are expressed
+like `11/21-11/30`, and recurrences are going to be expressed as `Every Monday`
+or thereabouts. What if the user just wants to know the free time in this criteria
+for this Monday, Wednesday, and Friday? Is it better to write `11/21, 11/23, 11/25`,
+or `11/21 11/23 11/25`? I'm leaning towards the first but I'd be interested if
+anyone has any other opinions.
 
 ## Questions
 
@@ -30,8 +33,21 @@ design process.
 you need to make, what implementation issue are you trying to solve, or how
 are you evaluating your design and implementation?**
 
+I don't have that many pressing issues. As with last week, most of my issues are
+with my implementation. Mainly, they are finishing up the current features and 
+deciding which other feature to look at. For finishing current features, improving
+how it links up with the Google Calendar API would be great.
+
 **What questions do you have for your critique partners? How can they best help
 you?**
 
+As per above, what if the user just wants to know the free time in this criteria
+for this Monday, Wednesday, and Friday? Is it better to write `11/21, 11/23, 11/25`,
+or `11/21 11/23 11/25`? I'm leaning towards the first but I'd be interested if
+anyone has other ideas or opinions.
+
 **How much time did you spend on the project this week? If you're working in a
 team, how did you share the labor?**
+
+I only spent 4 hours on the project this week :( I had a play on Saturday and rehearsing
+took over a lot of my free time (maybe should've used this to schedule?).
