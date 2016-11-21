@@ -2,13 +2,18 @@
 
 ## Last week's critique
 
-**TODO:** Fill in this part with a summary and reflection on the critque you
-received for last week's work. Answer questions such as:  How, specifically, did
-the feedback help improve the project? Did the feedback point out or offer
-something you hadn't considered? Did it help you make a design decision? Was it 
-helpful in addressing the most pressing issues in your project? How will you
-incorporate the feedback into your work? Will you change something about the 
-design, implementation, or evaluation as a result?
+Sam's critique focused on the grammar of the DSL. During the demo
+we'd discussed how users should be able to express recurrences, and their
+opinions definitely help me choose the more "natural" one: `Every [cardinal#] Monday`.
+I will also think about putting in a start and end date - they make the query more precise,
+which is what I want. The complication Sam mentioned is definitely valid and minimizing
+that issue would be great for usability!
+
+Regarding Sam's question about output, right now my output is chronological. If it's a
+date range between Monday and Friday, it will show the Monday free time first, then
+Tuesday, then Wednesday, etc. When there are no time available, I will send print/output
+an "error" message that tells the user that they don't have any free times that fit
+their criteria.
 
 ## Description
 
