@@ -8,7 +8,7 @@ I am pleased with the speed. The language also seems to be very concise but with
 
 ###What could be improved? For example, how could the user's experience be better? How might your implementation be simpler or more cohesive?###
 
-At the moment, better error reporting. Right now, there is basically zero error reporting. If it can get to the point where the DSL can tell the user what part of the user input is wrong, then it would be easier to use. The implementation definitely has room to be simpler. There are many layers of abstraction at the moment and I am looking at things to cut. For example I have `token`s and `struct`s that wrap tokens and add more things and so forth. For a (stilL) pretty simple constraint satisfaction DSL, 
+At the moment, better error reporting. Right now, there is basically zero error reporting. If it can get to the point where the DSL can tell the user what part of the user input is wrong, then it would be easier to use. The implementation definitely has room to be simpler. There are many layers of abstraction at the moment and I am looking at things to cut. For example I have `token`s and `struct`s that wrap tokens and add more things and so forth. For a (still) fairly simple constraint satisfaction DSL, these layers probably aren't needed!
 
 ###Re-visit your evaluation plan from the beginning of the project. Which tools have you used to evaluate the quality of your design? What have you learned from these evaluations? Have you made any significant changes as a result of these tools, the critiques, or user tests?###
 
