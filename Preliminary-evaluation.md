@@ -1,4 +1,4 @@
-Describe what you've done to evaluate your design. Have you tried it out on potential users? If so, what did you ask the users to do?
+##Describe what you've done to evaluate your design. Have you tried it out on potential users? If so, what did you ask the users to do?##
 
 I've been focusing on brevity - how many key strokes / how long does it take to input the commands so a user can get what they wanted? That seemed to be an emphasis and what my critique group has guided me to doing. I have tried it out on potential users. I asked them demo writing queries in the DSL and wanted their feedback on how "natural" it was and whether they'd use this daily. I also asked what they wanted to see in the output.
 
