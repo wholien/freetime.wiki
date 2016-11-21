@@ -12,8 +12,11 @@ At the moment, better error reporting. Right now, there is basically zero error 
 
 ###Re-visit your evaluation plan from the beginning of the project. Which tools have you used to evaluate the quality of your design? What have you learned from these evaluations? Have you made any significant changes as a result of these tools, the critiques, or user tests?###
 
+My evaluation plan from the beginning of the project focused on unit-testing and user-testing. For unit tests, assertions and golang tests have been useful! The main user-testing group I had was my critique group and they gave great suggestions! I have not made significant changes, except for when the unit tests are big and wrong. 
 
 ###Where did you run into trouble and why? For example, did you come up with some syntax that you found difficult to implement, given your host language choice? Did you want to support multiple features, but you had trouble getting them to play well together?###
+
+All my troubles have been implementation-related. I did get some language-design troubles, mostly focusing on how I should implement the IR and whatnot. However, those seem straight forward, if verbose/too abstracted at some points. I have not added enough features to see whether things play well together. There probably needs some change when those features are added.
 
 
 ###What's left to accomplish before the end of the project?###
