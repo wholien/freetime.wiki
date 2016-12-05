@@ -2,13 +2,9 @@
 
 ## Last week's critique
 
-**TODO:** Fill in this part with a summary and reflection on the critque you
-received for last week's work. Answer questions such as:  How, specifically, did
-the feedback help improve the project? Did the feedback point out or offer
-something you hadn't considered? Did it help you make a design decision? Was it 
-helpful in addressing the most pressing issues in your project? How will you
-incorporate the feedback into your work? Will you change something about the 
-design, implementation, or evaluation as a result?
+This week I've been busy doing implementation, and cranking things up so that I can have all the features I want done by 12/9 11:59pm midnight (basic query, recurrent, maybe more? :D).
+
+I'm really glad Michael liked my approach. I'm considering having the commas optional, but at the moment they're still mandatory. If I finish everything I want to finish, I'll come back and see whether I can make them optional. The big obstacle to that is I'm breaking the user's input into space-delimited strings. The commas and dashes work because `10/05,10/07,10/08` can be treated as one string. I also use the space-delimited-ness to parse different input, for example a single query would be `1hour 1pm-5pm 10/05-11/10`, which initially parses into 3 strings. Contrast this with `1hour 1pm-5pm Mondays 10/05-10/10`, which is 4 strings. Conveniently, these two different inputs have very different requirements, where the first is simply about finding an hour-long spot, but the latter is finding a recurrent hour-long spot. For more examples, see [here](https://github.com/wholien/freetime/blob/master/examples.md).
 
 ## Description
 
