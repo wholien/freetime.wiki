@@ -20,13 +20,13 @@ are you evaluating your design and implementation?**
 
 Implementation is the most pressing issue! I do not need to make any design decisions except decide on what "other" features I want in this DSL, other than adding events. A key thing for me is to be able to communicate the queried free time results to the user. An initial print to the terminal is a good start, but I think perhaps I can express them in a table. In this scenario, the program would always save the newest `freetime` query somewhere, and if the user inputs "show" then the free times will be printed line by line, with an index. This index can be used to add events into that time slot. The free time might print something like this:
 
--------------------------------------------------
-| index |      start        |        end        |
--------------------------------------------------
-|   0   |2016-12-05 13:15:00|2016-12-05 14:30:00|
--------------------------------------------------
-|   1   |2016-12-05 16:15:00|2016-12-05 17:30:00|
--------------------------------------------------  
+    -------------------------------------------------
+    | index |      start        |        end        |
+    -------------------------------------------------
+    |   0   |2016-12-05 13:15:00|2016-12-05 14:30:00|
+    -------------------------------------------------
+    |   1   |2016-12-05 16:15:00|2016-12-05 17:30:00|
+    -------------------------------------------------  
 
 **What questions do you have for your critique partners? How can they best help
 you?**
