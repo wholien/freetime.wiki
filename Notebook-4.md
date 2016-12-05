@@ -27,6 +27,7 @@ Implementation is the most pressing issue! I do not need to make any design deci
 `-------------------------------------------------`
 `|   1   |2016-12-05 16:15:00|2016-12-05 17:30:00|`
 `------------------------------------------------- `  
+
 **What questions do you have for your critique partners? How can they best help
 you?**
 
