@@ -1,3 +1,7 @@
-Critique by: _replace with your name_
+Critique by: Samantha Andow
 
-_replace with critique_
+The project looks like it's really close and I'm excited to see the final product in demonstration next Wednesday. I think that your justification for using spaces as the delimiter is good, especially since it lets you have better error messages than Michael and I can have. In that error message, you can also include a note that the user should not have spaces between their commas or spaces to hopefully help them out.
+
+In terms of the most important features I think that adding the time slot to Google Calendar would be the most important along with some way of saying when you want it to start. For instance, if your language found that there was a opening from 2-5 for your 1 hour meeting, I think there should be some way to tell the language that you want to schedule it for 3-4 instead of just in that larger time slot that the language found.
+
+Additionally, even though having it interact with Google Maps seems unnecessary and too complex, it could be interesting to have the user pick a time slot and then include a message letting the user know where they will be coming from (so hopefully the user can include travel time on their own). This one definitely seems like less of a priority, though.
